@@ -4,9 +4,27 @@
 
 twilio stores a log
 
-voice redirect straight file, lamba controls SMS
+voice redirect straight file, lamba controls SMS, updates S3
 
 option: all incoming calls go into conference
+
+## twilio
+
+stores a log
+
+## didww
+
+Can change forwarding number via API Update Mapping call
+
+Can also get call logs through Get CDR Log
+
+Requires reseller access to access the API
+
+API uses SOAP for communication
+
+Libraries are supplied for Ruby and PHP, some example code for Perl and C#
+
+There is an old, very incomplete Python implementation at https://github.com/atkinson/didww
 
 ## AWS
 
